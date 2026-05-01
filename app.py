@@ -1,6 +1,6 @@
-import streamlit as st
 import os
 import torch
+import streamlit as st
 from PIL import Image
 from torch.utils.data import DataLoader, Dataset
 from torchvision import transforms, models
@@ -85,7 +85,6 @@ if st.sidebar.button("Run TCAV Analysis"):
                 
             # Show a simple bar chart
             st.bar_chart({"Stripes": stripe_score, "Random": random_score})
-
     else:
         st.error("Please upload images for all three categories before running.")
 
